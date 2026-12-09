@@ -2,7 +2,7 @@
 
 I build AI-safety evals and web products, then test them against reality. CS + Math and EE at Washington University in St. Louis.
 
-**Site and write-ups:** [leoqin.com](https://www.leoqin.com) · **Email:** y.qin@wustl.edu
+**Site and write-ups:** [leoqin.com](https://www.leoqin.com) · **Google Scholar:** [Leo Qin](https://scholar.google.com/citations?user=qS7HUusAAAAJ) · **Email:** y.qin@wustl.edu
 
 ## Selected work
 
